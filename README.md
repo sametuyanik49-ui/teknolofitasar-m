@@ -1,1 +1,2 @@
-# teknolofitasar-m
+# yeni güncelleme
+# 2d görünümde ren değiştirme sorunu çözüldü
